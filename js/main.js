@@ -88,7 +88,7 @@ function copyCA(btn) {
 /* ── tickers ─────────────────────────────────────────────── */
 function buildTape(el, items) {
   if (!el) return;
-  const html = items.map((t) => '<span class="t-item">' + t + '</span><svg class="t-star" aria-hidden="true"><use href="#i-star"/></svg>').join('');
+  const html = items.map((t) => '<span class="t-item">' + t + '</span><svg class="t-star" aria-hidden="true"><use href="#i-eth-diamond"/></svg>').join('');
   el.innerHTML = '<div class="ticker-track">' + html + html + html + html + '</div>';
 }
 

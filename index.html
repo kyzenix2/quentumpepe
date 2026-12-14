@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quantum Pepe ($QEPE) | Alive. Dead. Both.</title>
 <meta name="description" content="Quantum Pepe ($QEPE): the frog in Schrodinger's box, alive and dead at the same time until somebody looks. Community meme token on Ethereum.">
-<meta name="theme-color" content="#c8ff2e">
+<meta name="theme-color" content="#627EEA">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Quantum Pepe ($QEPE)">
 <meta property="og:description" content="Alive. Dead. Both. Open the box and find out. Community meme token on Ethereum.">
@@ -43,6 +43,8 @@
 <symbol id="i-x" viewBox="0 0 24 24"><path d="M3 3h5.2l4.3 5.9L17.6 3H21l-6.8 7.9L21.5 21h-5.2l-4.7-6.4L5.9 21H2.5l7.3-8.4z" fill="currentColor"/></symbol>
 <symbol id="i-tg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"><path d="M21.5 3.5 2.5 11l6.5 2.3L18 6.5l-7 7.8.3 5.2 3-4 4.7 3.3z"/></symbol>
 <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter"><rect x="4.5" y="10.5" width="15" height="10.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/></symbol>
+<symbol id="i-eth-diamond" viewBox="0 0 24 32"><g stroke="#0e1330" stroke-width="1.4" stroke-linejoin="round"><path d="M12 1 L22 15 L12 20 L2 15 Z" fill="#8f9df2"/><path d="M12 1 L12 20 L2 15 Z" fill="#c3cbff"/><path d="M12 1 L22 15 L12 20 Z" fill="#627EEA"/><path d="M2 17.5 L12 23 L22 17.5 L12 31 Z" fill="#627EEA"/><path d="M2 17.5 L12 23 L12 31 Z" fill="#8f9df2"/><path d="M12 23 L22 17.5 L12 31 Z" fill="#4a63d6"/></g></symbol>
+
 </defs>
 </svg>
 
@@ -61,7 +63,7 @@
       <a href="#kit">Meme kit</a>
       <a href="#community">Community</a>
       <a class="btn btn-ink sm only-m" data-chart href="#"><svg class="ic"><use href="#i-chart"/></svg><span class="lbl">Chart</span></a>
-      <a class="btn btn-lime sm only-m" data-buy href="#"><svg class="ic"><use href="#i-swap"/></svg><span class="lbl">Buy $QEPE</span></a>
+      <a class="btn btn-eth sm only-m" data-buy href="#"><svg class="ic"><use href="#i-swap"/></svg><span class="lbl">Buy $QEPE</span></a>
     </nav>
     <div class="nav-cta">
       <a class="btn btn-paper sm" data-chart href="#"><svg class="ic"><use href="#i-chart"/></svg><span class="lbl">Chart</span></a>
@@ -73,12 +75,15 @@
 
 <main>
 <section class="hero">
+  <svg class="deco-dia dd1" aria-hidden="true"><use href="#i-eth-diamond"/></svg>
+  <svg class="deco-dia dd2" aria-hidden="true"><use href="#i-eth-diamond"/></svg>
+  <svg class="deco-dia dd3" aria-hidden="true"><use href="#i-eth-diamond"/></svg>
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <div class="badges">
-        <span class="badge b-ink"><svg class="ic"><use href="#i-eth"/></svg>Ethereum</span>
+        <span class="badge b-ink"><svg class="dia-ic" aria-hidden="true"><use href="#i-eth-diamond"/></svg>Ethereum</span>
         <span class="badge">Uniswap</span>
-        <span class="badge b-lime" data-status>CA coming soon</span>
+        <span class="badge b-eth" data-status>CA coming soon</span>
       </div>
       <h1 class="h-mega"><span>Quantum</span><span class="outlined">Pepe</span></h1>
       <p class="tagline"><mark>Alive.</mark> <mark class="m2">Dead.</mark> <mark class="m3">Both.</mark></p>
@@ -91,7 +96,7 @@
       </div>
 
       <div class="cta-row">
-        <a class="btn btn-lime lg" data-buy href="#"><svg class="ic"><use href="#i-swap"/></svg><span class="lbl">Buy $QEPE</span></a>
+        <a class="btn btn-eth lg" data-buy href="#"><svg class="ic"><use href="#i-swap"/></svg><span class="lbl">Buy $QEPE</span></a>
         <a class="btn btn-paper lg" data-chart href="#"><svg class="ic"><use href="#i-chart"/></svg><span class="lbl">Live chart</span></a>
         <button class="btn btn-violet lg" type="button" data-observe><svg class="ic"><use href="#i-eye"/></svg><span class="lbl">Observe</span></button>
       </div>
@@ -108,7 +113,7 @@
         </span>
         <span class="flap flap-l"><i></i></span>
         <span class="flap flap-r"><i></i></span>
-        <span class="qb-front"><span class="qb-label"><small>Property of nobody</small><b>Schr&ouml;dinger's box</b><small>Handle with curiosity</small></span></span>
+        <span class="qb-front"><i class="facet f1"></i><i class="facet f2"></i><span class="qb-label"><small>Property of nobody</small><b>Schr&ouml;dinger's box</b><small>Handle with curiosity</small></span></span>
         <span class="qb-state" id="stateChip"><span id="stateTxt">UNOBSERVED: ALIVE + DEAD</span></span>
         <span class="stamp s-alive" aria-hidden="true">ALIVE</span>
         <span class="stamp s-dead" aria-hidden="true">DEAD</span>
@@ -152,7 +157,7 @@
         <div class="quote"><svg class="ic"><use href="#i-box"/></svg><span>Dead or alive? Observe to find out.</span></div>
       </div>
       <div class="lore-cards">
-        <article class="lcard reveal c-lime"><span class="n">01</span><h3>Superposition</h3><p>Box shut. The frog is every possible frog at once. Alive and dead, stacked on top of each other.</p><span class="mini-frogs"><svg><use href="#pepe-alive"/></svg><svg><use href="#pepe-dead"/></svg></span></article>
+        <article class="lcard reveal c-eth"><span class="n">01</span><h3>Superposition</h3><p>Box shut. The frog is every possible frog at once. Alive and dead, stacked on top of each other.</p><span class="mini-frogs"><svg><use href="#pepe-alive"/></svg><svg><use href="#pepe-dead"/></svg></span></article>
         <article class="lcard reveal c-white"><span class="n">02</span><h3>Observation</h3><p>You scroll past. You hover the box. You tap Observe. Congratulations, you are now the observer.</p></article>
         <article class="lcard reveal c-ink"><span class="n">03</span><h3>Collapse</h3><p>One outcome gets picked. Alive or dead. The box opens, the stamp comes down, and it resets to both.</p></article>
       </div>
@@ -170,7 +175,7 @@
       <article class="step reveal"><span class="sn">4</span><svg class="ic big"><use href="#i-check"/></svg><h3>Check the CA, swap</h3><p>Make sure the token address matches the contract address on this page, set your amount, and confirm the swap.</p></article>
     </div>
     <div class="buy-cta reveal">
-      <a class="btn btn-lime lg" data-buy href="#"><svg class="ic"><use href="#i-swap"/></svg><span class="lbl">Buy $QEPE on Uniswap</span></a>
+      <a class="btn btn-eth lg" data-buy href="#"><svg class="ic"><use href="#i-swap"/></svg><span class="lbl">Buy $QEPE on Uniswap</span></a>
       <a class="btn btn-paper lg" data-chart href="#"><svg class="ic"><use href="#i-chart"/></svg><span class="lbl">Open chart</span></a>
     </div>
     <div class="warn reveal"><svg class="ic"><use href="#i-shield"/></svg><p><b>Same name, different token.</b> Other tokens use the name Quantum Pepe. Only the contract address on this page is this one. Copy it from here and compare every character before you swap.</p></div>
@@ -213,10 +218,10 @@
   <div class="wrap">
     <div class="sec-head reveal"><p class="eyebrow">Community</p><h2 class="h2">Open the box <span class="hl">together</span></h2><p class="lead" data-social-lead>Everything on this page points at one contract address. Verify it on-chain, and trust the CA over any DM, reply or ad.</p></div>
     <div class="comm-grid">
-      <a class="comm-card reveal c-lime" data-chart href="#"><svg class="ic big"><use href="#i-chart"/></svg><b>Live chart</b><span>Price and trades on Dexscreener</span><svg class="ic go"><use href="#i-arrow"/></svg></a>
+      <a class="comm-card reveal c-eth" data-chart href="#"><svg class="ic big"><use href="#i-chart"/></svg><b>Live chart</b><span>Price and trades on Dexscreener</span><svg class="ic go"><use href="#i-arrow"/></svg></a>
       <a class="comm-card reveal" data-explorer href="#"><svg class="ic big"><use href="#i-shield"/></svg><b>Etherscan</b><span>Read the contract and transfers</span><svg class="ic go"><use href="#i-arrow"/></svg></a>
       <a class="comm-card reveal c-ink" data-buy href="#"><svg class="ic big"><use href="#i-swap"/></svg><b>Uniswap</b><span>Swap ETH for $QEPE</span><svg class="ic go"><use href="#i-arrow"/></svg></a>
-      <a class="comm-card reveal c-lime" data-x href="#" hidden><svg class="ic big"><use href="#i-x"/></svg><b>X</b><span>Follow for memes and updates</span><svg class="ic go"><use href="#i-arrow"/></svg></a>
+      <a class="comm-card reveal c-eth" data-x href="#" hidden><svg class="ic big"><use href="#i-x"/></svg><b>X</b><span>Follow for memes and updates</span><svg class="ic go"><use href="#i-arrow"/></svg></a>
       <a class="comm-card reveal" data-tg href="#" hidden><svg class="ic big"><use href="#i-tg"/></svg><b>Telegram</b><span>Join the group</span><svg class="ic go"><use href="#i-arrow"/></svg></a>
     </div>
     <p class="fine" id="socEmpty">No official X or Telegram has been published for this token yet. If someone claims otherwise, check that they link the same contract address.</p>
